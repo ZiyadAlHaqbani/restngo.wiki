@@ -1,0 +1,1 @@
+REST'nGO contains a DSL interface for those who wish to avoid the test builder.
