@@ -8,6 +8,7 @@ The DSL interface is an alternative to the ```builder``` package, for those who 
 ## Syntax
 
 The DSL's syntax models that of a simple recursive function call. It prioritizes clarity and type safety over flexibility. The syntax doesn't exactly model the internal behavior or structure of the test tree, but contains enough information for users to understand written tests quickly. Its function-call style syntax also means that many code editors can format it without issues.
+variadic parameter lists MUST support trailing commas.
 
 ### Tokens
 #### ID
